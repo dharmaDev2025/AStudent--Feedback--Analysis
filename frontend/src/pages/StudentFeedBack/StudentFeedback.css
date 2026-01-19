@@ -1,0 +1,88 @@
+/* ===== Container Styling ===== */
+.feedback-container {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Form Styling ===== */
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-form h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.teacher-name {
+  text-align: center;
+  font-weight: 500;
+  color: #34495e;
+  margin-bottom: 20px;
+}
+
+.feedback-form label {
+  font-weight: 500;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  resize: none;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  border-color: #3498db;
+}
+
+/* ===== Submit Button ===== */
+.feedback-form button {
+  padding: 12px 0;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.feedback-form button:hover {
+  background-color: #2980b9;
+}
+
+/* ===== Success Message ===== */
+.success-msg {
+  color: green;
+  text-align: center;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 480px) {
+  .feedback-container {
+    margin: 50px 15px;
+    padding: 25px 15px;
+  }
+
+  .feedback-form input,
+  .feedback-form textarea,
+  .feedback-form button {
+    font-size: 0.95rem;
+  }
+}

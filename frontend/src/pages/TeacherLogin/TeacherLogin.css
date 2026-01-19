@@ -1,0 +1,87 @@
+/* ===== Teacher/Admin Container Styling ===== */
+.teacher-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Form Styling ===== */
+.teacher-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.teacher-form h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.teacher-form label {
+  font-weight: 500;
+}
+
+/* ===== Input Fields ===== */
+.teacher-form input {
+  padding: 12px 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.teacher-form input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52,152,219,0.3);
+}
+
+/* ===== Submit Button ===== */
+.teacher-form button {
+  padding: 12px 0;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease, transform 0.2s;
+}
+
+.teacher-form button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* ===== Error Message ===== */
+.error {
+  color: red;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 480px) {
+  .teacher-container {
+    margin: 50px 15px;
+    padding: 25px 15px;
+  }
+
+  .teacher-form input,
+  .teacher-form button {
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  .teacher-form h2 {
+    font-size: 1.3rem;
+  }
+}

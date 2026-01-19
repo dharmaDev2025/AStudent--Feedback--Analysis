@@ -1,0 +1,131 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Body Styling ===== */
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* ===== Center Container ===== */
+.container {
+  width: 100%;
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Headings ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #34495e;
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* ===== Inputs & Textarea ===== */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+}
+
+/* ===== Buttons ===== */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #3498db;
+  border: none;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* ===== Links / Clickable Text ===== */
+.link {
+  color: #3498db;
+  text-align: center;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Feedback Card (Admin Dashboard) ===== */
+.card {
+  background: #ffffff;
+  border-left: 5px solid #3498db;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card p {
+  margin-bottom: 6px;
+}
+
+/* ===== Sentiment Colors ===== */
+.sentiment-positive {
+  color: green;
+  font-weight: bold;
+}
+
+.sentiment-negative {
+  color: red;
+  font-weight: bold;
+}
+
+.sentiment-neutral {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+/* ===== Role Selection Buttons ===== */
+.role-buttons button {
+  margin-bottom: 12px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .container {
+    margin: 40px 15px;
+  }
+}
